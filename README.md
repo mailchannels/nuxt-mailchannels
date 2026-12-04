@@ -138,6 +138,7 @@ NUXT_MAILCHANNELS_TO_NAME=
 
 > [!NOTE]
 > Setting environment variables will override the settings in `nuxt.config.ts` file.
+> A blank `NUXT_MAILCHANNELS_CC` or `NUXT_MAILCHANNELS_BCC` clears that default.
 
 ## Server utils
 

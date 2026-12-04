@@ -11,6 +11,10 @@ export const overrideRecipient = <T>(
 
   const recipient = override || config
 
+  if (typeof recipient === 'string' && !recipient.trim()) {
+    return undefined
+  }
+
   if (
     typeof recipient === 'object'
     && 'name' in recipient
