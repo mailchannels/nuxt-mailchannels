@@ -38,8 +38,8 @@ export const useMailChannels = () => {
    * @example
    * ```ts
    * // Inside an API route handler
-   * export default defineEventHandler(async (event) => {
-   *   const mailchannels = useMailChannels(event)
+   * export default defineEventHandler(async () => {
+   *   const mailchannels = useMailChannels()
    *
    *   const { data, error } = await mailchannels.send({
    *     to: 'to@example.com',
@@ -66,8 +66,8 @@ export const useMailChannels = () => {
      * @example
      * ```ts
      * // Inside an API route handler
-     * export default defineEventHandler(async (event) => {
-     *   const mailchannels = useMailChannels(event)
+     * export default defineEventHandler(async () => {
+     *   const mailchannels = useMailChannels()
      *
      *   const { data, error } = await mailchannels.queue({
      *     to: 'to@example.com',
