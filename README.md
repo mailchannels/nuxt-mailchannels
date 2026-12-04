@@ -397,16 +397,13 @@ rendered message in the `data.rendered` property of the response.
 export default defineEventHandler(async (event) => {
   const mailchannels = useMailChannels()
 
-  const { data, error } = await mailchannels.send(
-    {
-      from: 'from@example.com',
-      to: 'to@example.com',
-      subject: 'Test',
-      html: '<p>Test</p>',
-      text: 'Test'
-    },
-    true
-  ) // <-- `true` = dryRun enabled
+  const { data, error } = await mailchannels.send({
+    from: 'from@example.com',
+    to: 'to@example.com',
+    subject: 'Test',
+    html: '<p>Test</p>',
+    text: 'Test'
+  }, true) // <-- `true` = dryRun enabled
 
   return { data }
 })
