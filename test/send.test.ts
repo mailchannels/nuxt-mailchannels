@@ -50,7 +50,9 @@ vi.mock(import('@mailchannels/sdk'), async (importOriginal) => {
 vi.mock('nuxt/server', () => ({
   useRuntimeConfig: vi.fn(() => ({
     mailchannels: {
-      ...nuxtConfig.runtimeConfig?.mailchannels,
+      ...(nuxtConfig.runtimeConfig && 'mailchannels' in nuxtConfig.runtimeConfig
+        ? nuxtConfig.runtimeConfig.mailchannels
+        : {}),
       ...nuxtConfig.mailchannels,
     },
   })),
