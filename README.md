@@ -184,6 +184,9 @@ The `send` method sends an email using the MailChannels API.
 > If you set the `bcc`, `cc`, `from`, `to` properties in the `send` method, they will override the
 > default global settings set in the `nuxt.config.ts` or `.env` file.
 
+With `personalizations`, each group inherits the configured `cc` and `bcc` defaults for fields it
+omits. Set `cc` or `bcc` on a group to replace that default, or use `[]` to clear it for that group.
+
 ### Arguments
 
 | Argument | Type | Description | Required |

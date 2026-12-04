@@ -21,14 +21,35 @@ export const useMailChannels = () => {
   const mailchannels = new MailChannelsClient(config.apiKey)
   const emails = new Emails(mailchannels)
 
-  const getOverrides = (options: EmailsSendOptionsWithOverrides) => (<EmailsSendOptions>{
-    ...options,
-    to: overrideRecipient(config.to, options.to),
-    from: overrideRecipient(config.from, options.from),
-    cc: overrideRecipient(config.cc, options.cc),
-    bcc: overrideRecipient(config.bcc, options.bcc),
-    dkim: defu(options.dkim, config.dkim),
-  })
+  const getOverrides = (options: EmailsSendOptionsWithOverrides) => {
+    const { personalizations, to, cc, bcc, ...messageOptions } = options
+    const message = {
+      ...messageOptions,
+      from: overrideRecipient(config.from, messageOptions.from),
+      dkim: defu(messageOptions.dkim, config.dkim),
+    }
+
+    if (personalizations) {
+      const defaultCc = overrideRecipient(config.cc)
+      const defaultBcc = overrideRecipient(config.bcc)
+
+      return <EmailsSendOptions>{
+        ...message,
+        personalizations: personalizations.map(personalization => ({
+          ...personalization,
+          cc: personalization.cc ?? defaultCc,
+          bcc: personalization.bcc ?? defaultBcc,
+        })),
+      }
+    }
+
+    return <EmailsSendOptions>{
+      ...message,
+      to: overrideRecipient(config.to, to),
+      cc: overrideRecipient(config.cc, cc),
+      bcc: overrideRecipient(config.bcc, bcc),
+    }
+  }
 
   return {
   /**
