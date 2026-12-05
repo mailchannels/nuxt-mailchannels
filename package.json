@@ -10,11 +10,6 @@
   ],
   "homepage": "https://github.com/mailchannels/nuxt-mailchannels",
   "license": "MIT",
-  "author": {
-    "name": "Yizack Rangel",
-    "email": "yizackr@gmail.com",
-    "url": "https://yizack.com"
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mailchannels/nuxt-mailchannels.git"
