@@ -1,6 +1,18 @@
 # Changelog
 
 
+## v0.5.1
+
+[compare changes](https://github.com/mailchannels/nuxt-mailchannels/compare/v0.5.0...v0.5.1)
+
+### 🏡 Chore
+
+- Upgrade `@mailchannels/sdk` ([d44c77e](https://github.com/mailchannels/nuxt-mailchannels/commit/d44c77e))
+
+### ❤️ Contributors
+
+- Yizack Rangel ([@Yizack](https://github.com/Yizack))
+
 ## v0.5.0
 
 [compare changes](https://github.com/mailchannels/nuxt-mailchannels/compare/v0.4.14...v0.5.0)
