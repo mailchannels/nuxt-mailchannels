@@ -1,6 +1,43 @@
 # Changelog
 
 
+## v0.5.0
+
+[compare changes](https://github.com/mailchannels/nuxt-mailchannels/compare/v0.4.14...v0.5.0)
+
+### 🚀 Enhancements
+
+- ⚠️  Require nuxt 4.6.0 or later ([c6da7db](https://github.com/mailchannels/nuxt-mailchannels/commit/c6da7db))
+
+### 🩹 Fixes
+
+- **config:** Preserve recipient arrays ([11c2025](https://github.com/mailchannels/nuxt-mailchannels/commit/11c2025))
+- Apply recipient defaults to personalizations ([c0a3d97](https://github.com/mailchannels/nuxt-mailchannels/commit/c0a3d97))
+- Clear blank CC and BCC defaults ([388135e](https://github.com/mailchannels/nuxt-mailchannels/commit/388135e))
+
+### 📖 Documentation
+
+- **readme:** Update playground repository link ([7b0cdb1](https://github.com/mailchannels/nuxt-mailchannels/commit/7b0cdb1))
+- Update `useMailChannels` JSDoc examples ([04ecc0c](https://github.com/mailchannels/nuxt-mailchannels/commit/04ecc0c))
+- **readme:** Adjust dry run example ([4361bba](https://github.com/mailchannels/nuxt-mailchannels/commit/4361bba))
+
+### 🏡 Chore
+
+- Update all dependencies ([73d6000](https://github.com/mailchannels/nuxt-mailchannels/commit/73d6000))
+- Remove author field and update package ownership metadata ([5a1e753](https://github.com/mailchannels/nuxt-mailchannels/commit/5a1e753))
+
+### ✅ Tests
+
+- Guard runtime mailchannels config ([d9e472b](https://github.com/mailchannels/nuxt-mailchannels/commit/d9e472b))
+
+#### ⚠️ Breaking Changes
+
+- ⚠️  Require nuxt 4.6.0 or later ([c6da7db](https://github.com/mailchannels/nuxt-mailchannels/commit/c6da7db))
+
+### ❤️ Contributors
+
+- Yizack Rangel ([@Yizack](https://github.com/Yizack))
+
 ## v0.4.14
 
 [compare changes](https://github.com/mailchannels/nuxt-mailchannels/compare/v0.4.13...v0.4.14)
