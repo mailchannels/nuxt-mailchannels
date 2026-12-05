@@ -16,7 +16,7 @@ export default defineNuxtModule<ModuleOptions>({
     name: 'mailchannels',
     configKey: 'mailchannels',
     compatibility: {
-      nuxt: '>=3.0.0',
+      nuxt: '>=4.6.0',
     },
   },
   defaults: {

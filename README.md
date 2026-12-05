@@ -49,7 +49,7 @@ package, the Official MailChannels Email API SDK for Node.js.
 
 ## Requirements
 
-- Nuxt 3 or higher
+- Nuxt 4.6.0 or later
 - MailChannels account and Email API key
 
 > [!WARNING]
